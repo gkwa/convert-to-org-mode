@@ -1,4 +1,4 @@
-FROM silex/emacs@sha256:dd206a576c53b8829ec31bd36a9c1ab1a9ff0f500c2eeea14fc90e1001edcca7
+FROM silex/emacs@sha256:328ba6726f96b5691fba54b1a65acda02b7b6cefa05097b4959d35d36edb8c39
 
 COPY . .
 
